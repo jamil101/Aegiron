@@ -1,4 +1,4 @@
-<p align="center"><img src="pyvault/assets/logo.png" alt="Aegiron logo" width="128"></p>
+<p align="center"><img src="https://github.com/jamil101/Aegiron/blob/main/images/logo.png" alt="Aegiron logo" width="128"></p>
 
 # Aegiron
 
